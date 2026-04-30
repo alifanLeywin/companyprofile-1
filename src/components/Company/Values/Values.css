@@ -1,0 +1,4 @@
+/* Values — animation-only */
+.values__item {
+  will-change: transform, opacity;
+}

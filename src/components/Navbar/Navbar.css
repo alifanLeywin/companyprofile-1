@@ -1,0 +1,29 @@
+/* Navbar — animation-only styles */
+
+.navbar-pill {
+  will-change: transform, opacity;
+}
+
+/* The expanding container that grows from the pill */
+.navbar-expand {
+  will-change: width, height, border-radius;
+  transition: none; /* GSAP handles all transitions */
+}
+
+/* Link animation states */
+.navbar-expand__link {
+  will-change: transform, opacity;
+}
+
+/* Hamburger line transitions */
+.navbar-hamburger-line {
+  transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1),
+              opacity 0.25s ease;
+}
+
+/* Backdrop */
+.navbar-backdrop {
+  will-change: opacity;
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+}

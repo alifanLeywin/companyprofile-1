@@ -1,0 +1,4 @@
+/* About — Zentry-style expanding image */
+.about__expand-img {
+  will-change: clip-path;
+}

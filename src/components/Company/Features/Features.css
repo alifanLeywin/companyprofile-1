@@ -1,0 +1,8 @@
+/* Features — animation-only */
+.feature-row__link svg {
+  transition: transform 0.2s ease;
+}
+
+.feature-row__link:hover svg {
+  transform: translateX(4px);
+}

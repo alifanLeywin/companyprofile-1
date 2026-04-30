@@ -1,0 +1,8 @@
+/* Manifesto — animation-only */
+.manifesto__carousel {
+  will-change: transform;
+}
+
+.manifesto__carousel-track {
+  will-change: transform;
+}

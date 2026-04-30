@@ -1,0 +1,16 @@
+/* Gallery — animation-only */
+.gallery__item img {
+  transition: transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.gallery__item:hover img {
+  transform: scale(1.06);
+}
+
+.gallery__item-overlay {
+  transition: opacity 0.3s ease;
+}
+
+.gallery__item:hover .gallery__item-overlay {
+  opacity: 1;
+}
